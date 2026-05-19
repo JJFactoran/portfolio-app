@@ -49,16 +49,18 @@ const NavbarComponent = () => {
         </button>
 
         {/* Desktop menu links */}
-        <div className="hidden items-center gap-8 font-bold md:flex">
-          {links.map((link) => (
-            <button
-              key={link}
-              className="transition hover:text-primary-hover"
-              type="button"
-            >
-              {link}
-            </button>
-          ))}
+        <div className="hidden md:flex flex-1 items-center justify-between gap-6 font-bold">
+          <div className="flex flex-1 items-center justify-center gap-8">
+            {links.map((link) => (
+              <button
+                key={link}
+                className="transition hover:text-primary-hover"
+                type="button"
+              >
+                {link}
+              </button>
+            ))}
+          </div>
 
           <button className="rounded-full bg-primary px-6 py-2 text-sm font-bold hover:bg-primary-hover">
             Contact me

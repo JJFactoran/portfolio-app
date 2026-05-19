@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #fb923c;      /* orange-400 */
-  --color-primary-hover: #f97316; /* orange-500 */
+  --color-primary: #f97316;      /* orange-400 */
+  --color-primary-hover: #fb923c; /* orange-500 */
 
   --color-dark-bg: #1f2937;      /* gray-800 */
   --color-dark-card: #374151;    /* gray-700 */
