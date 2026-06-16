@@ -1,19 +1,41 @@
+import NavbarComponent from "./components/Navbar";
+import FileDownloadOutlinedIcon from "@mui/icons-material/FileDownloadOutlined";
+
 function App() {
   return (
     <>
-      <div className="bg-white dark:bg-gray-800 rounded-lg px-6 py-8 ring shadow-xl ring-gray-900/5">
-        <div>
-          <span className="inline-flex items-center justify-center rounded-md bg-indigo-500 p-2 shadow-lg">
-            <svg className="h-6 w-6 stroke-white"></svg>
-          </span>
+      <NavbarComponent />
+      {/* Hero section */}
+      <div className="mx-auto max-w-7xl px-6 py-5">
+        <div className="mt-2 md:mt-20 grid gap-4 w-full md:w-1/2 max-w-2xl">
+          <h4 className="text-sm md:text-md">Hello!</h4>
+          <h1 className="text-3xl md:text-4xl font-bold">I'm John Jefferson</h1>
+          <h4 className="text-lg md:text-xl text-primary">
+            Frontend-Focused Full-Stack Developer
+          </h4>
+          <p className="text-sm md:text-md">
+            Building scalable, high-performance web applications with React and
+            TypeScript, focused on modern frontend architecture and user
+            experience.
+          </p>
+          <p className="text-sm md:text-md">
+            7 years of experience delivering enterprise systems, SPA migrations,
+            reusable UI libraries, and end-to-end features in Agile teams.
+          </p>
+          <div className="flex flex-col md:flex-row gap-6 mt-2">
+            <button className="w-full md:w-48 rounded-full bg-primary px-6 py-2 text-sm font-bold hover:bg-primary-hover">
+              <div className="flex items-center justify-center gap-2">
+                <FileDownloadOutlinedIcon />
+                <span>Download CV</span>
+              </div>
+            </button>
+            <button className="w-full md:w-auto rounded-full bg-[#0a66c2] px-6 py-2 text-sm font-bold hover:bg-[#0a66c2]/90">
+              <div className="flex items-center justify-center gap-2">
+                Linkedin
+              </div>
+            </button>
+          </div>
         </div>
-        <h3 className="text-gray-900 dark:text-white mt-5 text-base font-medium tracking-tight ">
-          Writes upside-down
-        </h3>
-        <p className="text-gray-500 dark:text-gray-400 mt-2 text-sm ">
-          The Zero Gravity Pen can be used to write in any orientation,
-          including upside-down. It even works in outer space.
-        </p>
       </div>
     </>
   );

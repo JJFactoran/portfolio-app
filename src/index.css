@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #f97316;      /* orange-400 */
+  --color-primary-hover: #fb923c; /* orange-500 */
+
+  --color-dark-bg: #1f2937;      /* gray-800 */
+  --color-dark-card: #374151;    /* gray-700 */
+  --color-dark-border: #4b5563;  /* gray-600 */
+
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: white;
+  font-family: var(--font-sans);
+}
